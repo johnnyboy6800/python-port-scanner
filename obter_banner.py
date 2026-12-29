@@ -1,0 +1,1 @@
+def obter_banner
